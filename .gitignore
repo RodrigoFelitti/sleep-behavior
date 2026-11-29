@@ -1,0 +1,25 @@
+# personal health data, never committed
+data/personal/
+data/kaggle/*.csv
+!data/kaggle/.gitkeep
+reports/analysis_merged.csv
+
+# generated files
+models/*.pkl
+reports/*.png
+reports/*.pdf
+fhir/*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# editor and os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
