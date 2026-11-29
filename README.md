@@ -18,6 +18,10 @@ The work is split in three phases:
 
 The classifier reached an F1 of 0.98 on the Kaggle test split, but on 14 real nights it agreed with the morning rating only 57% of the time. Stress drove the model (correlation of -0.70 with its output) while having almost no relation to the subjective rating (-0.07). No habit showed a clear link with poor sleep. The full discussion is in the final report.
 
+## How it works
+
+![Architecture](architecture.png)
+
 ## Running
 
 ```bash
